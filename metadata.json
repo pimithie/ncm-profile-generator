@@ -1,0 +1,5 @@
+{
+  "name": "NCM Profile Gen",
+  "description": "Generate custom avatars and profile backgrounds for NetEase Cloud Music using Gemini and Veo.",
+  "requestFramePermissions": []
+}
